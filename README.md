@@ -6,15 +6,15 @@ podcasts <- read.csv("podcast_rankings.csv")
 knitr::kable(head(podcasts, 10))
 ```
 
-| rank | podcast                            | date                       |
-|-----:|:-----------------------------------|:---------------------------|
-|    1 | Opinionated History of Mathematics | 2026-11-30 11:24:54.808472 |
-|    2 | The Art of Mathematics             | 2026-11-30 11:24:54.808472 |
-|    3 | Breaking Math Podcast              | 2026-11-30 11:24:54.808472 |
-|    4 | Carry the Two                      | 2026-11-30 11:24:54.808472 |
-|    5 | Deep Papers                        | 2026-11-30 11:24:54.808472 |
-|    6 | Casual Inference                   | 2026-11-30 11:24:54.808472 |
-|    7 | aboutlogic                         | 2026-11-30 11:24:54.808472 |
-|    8 | The Cartesian Cafe                 | 2026-11-30 11:24:54.808472 |
-|    9 | Math! Science! History!            | 2026-11-30 11:24:54.808472 |
-|   10 | Math Deep Dive                     | 2026-11-30 11:24:54.808472 |
+| rank | podcast                                | date                      |
+|-----:|:---------------------------------------|:--------------------------|
+|    1 | Casual Inference                       | 2026-12-01 19:01:49.43121 |
+|    2 | Deep Papers                            | 2026-12-01 19:01:49.43121 |
+|    3 | SOA Podcasts - Society of Actuaries    | 2026-12-01 19:01:49.43121 |
+|    4 | The Art of Mathematics                 | 2026-12-01 19:01:49.43121 |
+|    5 | Breaking Math Podcast                  | 2026-12-01 19:01:49.43121 |
+|    6 | aboutlogic                             | 2026-12-01 19:01:49.43121 |
+|    7 | Million Dollar Problems of Mathematics | 2026-12-01 19:01:49.43121 |
+|    8 | Opinionated History of Mathematics     | 2026-12-01 19:01:49.43121 |
+|    9 | In the Interim…                        | 2026-12-01 19:01:49.43121 |
+|   10 | SawFin Mathematics                     | 2026-12-01 19:01:49.43121 |
