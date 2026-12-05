@@ -6,15 +6,15 @@ podcasts <- read.csv("podcast_rankings.csv")
 knitr::kable(head(podcasts, 10))
 ```
 
-| rank | podcast                                | date                       |
-|-----:|:---------------------------------------|:---------------------------|
-|    1 | SOA Podcasts - Society of Actuaries    | 2026-12-04 04:33:47.995509 |
-|    2 | Deep Papers                            | 2026-12-04 04:33:47.995509 |
-|    3 | aboutlogic                             | 2026-12-04 04:33:47.995509 |
-|    4 | Breaking Math Podcast                  | 2026-12-04 04:33:47.995509 |
-|    5 | Casual Inference                       | 2026-12-04 04:33:47.995509 |
-|    6 | The Art of Mathematics                 | 2026-12-04 04:33:47.995509 |
-|    7 | Opinionated History of Mathematics     | 2026-12-04 04:33:47.995509 |
-|    8 | In the Interim…                        | 2026-12-04 04:33:47.995509 |
-|    9 | Maths on the Move                      | 2026-12-04 04:33:47.995509 |
-|   10 | Million Dollar Problems of Mathematics | 2026-12-04 04:33:47.995509 |
+| rank | podcast                             | date                       |
+|-----:|:------------------------------------|:---------------------------|
+|    1 | SOA Podcasts - Society of Actuaries | 2026-12-05 10:29:22.576011 |
+|    2 | Deep Papers                         | 2026-12-05 10:29:22.576011 |
+|    3 | aboutlogic                          | 2026-12-05 10:29:22.576011 |
+|    4 | Mathing with Dan and Bianca         | 2026-12-05 10:29:22.576011 |
+|    5 | Opinionated History of Mathematics  | 2026-12-05 10:29:22.576011 |
+|    6 | Ten Minute Math                     | 2026-12-05 10:29:22.576011 |
+|    7 | Breaking Math Podcast               | 2026-12-05 10:29:22.576011 |
+|    8 | Carry the Two                       | 2026-12-05 10:29:22.576011 |
+|    9 | Casual Inference                    | 2026-12-05 10:29:22.576011 |
+|   10 | The Art of Mathematics              | 2026-12-05 10:29:22.576011 |
