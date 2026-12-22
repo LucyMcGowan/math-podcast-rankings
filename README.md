@@ -6,15 +6,15 @@ podcasts <- read.csv("podcast_rankings.csv")
 knitr::kable(head(podcasts, 10))
 ```
 
-| rank | podcast                             | date                       |
-|-----:|:------------------------------------|:---------------------------|
-|    1 | The Rest Is Science                 | 2026-12-21 08:43:11.396861 |
-|    2 | Math Deep Dive                      | 2026-12-21 08:43:11.396861 |
-|    3 | Breaking Math Podcast               | 2026-12-21 08:43:11.396861 |
-|    4 | Deep Papers                         | 2026-12-21 08:43:11.396861 |
-|    5 | SOA Podcasts - Society of Actuaries | 2026-12-21 08:43:11.396861 |
-|    6 | The Math Club                       | 2026-12-21 08:43:11.396861 |
-|    7 | The Cartesian Cafe                  | 2026-12-21 08:43:11.396861 |
-|    8 | Opinionated History of Mathematics  | 2026-12-21 08:43:11.396861 |
-|    9 | aboutlogic                          | 2026-12-21 08:43:11.396861 |
-|   10 | The Art of Mathematics              | 2026-12-21 08:43:11.396861 |
+| rank | podcast                                | date                       |
+|-----:|:---------------------------------------|:---------------------------|
+|    1 | The Rest Is Science                    | 2026-12-22 08:43:02.491026 |
+|    2 | Breaking Math Podcast                  | 2026-12-22 08:43:02.491026 |
+|    3 | Math Deep Dive                         | 2026-12-22 08:43:02.491026 |
+|    4 | SOA Podcasts - Society of Actuaries    | 2026-12-22 08:43:02.491026 |
+|    5 | Deep Papers                            | 2026-12-22 08:43:02.491026 |
+|    6 | Opinionated History of Mathematics     | 2026-12-22 08:43:02.491026 |
+|    7 | The Cartesian Cafe                     | 2026-12-22 08:43:02.491026 |
+|    8 | In the Interim…                        | 2026-12-22 08:43:02.491026 |
+|    9 | Million Dollar Problems of Mathematics | 2026-12-22 08:43:02.491026 |
+|   10 | My Favorite Theorem                    | 2026-12-22 08:43:02.491026 |
