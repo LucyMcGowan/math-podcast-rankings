@@ -6,15 +6,15 @@ podcasts <- read.csv("podcast_rankings.csv")
 knitr::kable(head(podcasts, 10))
 ```
 
-| rank | podcast                             | date                       |
-|-----:|:------------------------------------|:---------------------------|
-|    1 | The Rest Is Science                 | 2026-12-31 09:11:46.066757 |
-|    2 | SOA Podcasts - Society of Actuaries | 2026-12-31 09:11:46.066757 |
-|    3 | The Art of Mathematics              | 2026-12-31 09:11:46.066757 |
-|    4 | Math Deep Dive                      | 2026-12-31 09:11:46.066757 |
-|    5 | Deep Papers                         | 2026-12-31 09:11:46.066757 |
-|    6 | Breaking Math Podcast               | 2026-12-31 09:11:46.066757 |
-|    7 | Opinionated History of Mathematics  | 2026-12-31 09:11:46.066757 |
-|    8 | In the Interim…                     | 2026-12-31 09:11:46.066757 |
-|    9 | aboutlogic                          | 2026-12-31 09:11:46.066757 |
-|   10 | Carry the Two                       | 2026-12-31 09:11:46.066757 |
+| rank | podcast                             | date                      |
+|-----:|:------------------------------------|:--------------------------|
+|    1 | The Rest Is Science                 | 2027-01-01 09:36:07.37854 |
+|    2 | SOA Podcasts - Society of Actuaries | 2027-01-01 09:36:07.37854 |
+|    3 | Math Deep Dive                      | 2027-01-01 09:36:07.37854 |
+|    4 | Breaking Math Podcast               | 2027-01-01 09:36:07.37854 |
+|    5 | The Art of Mathematics              | 2027-01-01 09:36:07.37854 |
+|    6 | Opinionated History of Mathematics  | 2027-01-01 09:36:07.37854 |
+|    7 | My Favorite Theorem                 | 2027-01-01 09:36:07.37854 |
+|    8 | Deep Papers                         | 2027-01-01 09:36:07.37854 |
+|    9 | Casual Inference                    | 2027-01-01 09:36:07.37854 |
+|   10 | Carry the Two                       | 2027-01-01 09:36:07.37854 |
